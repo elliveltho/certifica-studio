@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "studio": {
+    "name": "Certifica Studio",
+    "locale": "pt-BR",
+    "demoTenantDomain": "contoso.onmicrosoft.com",
+    "demoCustomDomain": "contoso.com",
+    "version": "1.0.0"
+  },
+  "video": {
+    "engine": "remotion",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioSampleRate": 48000
+  },
+  "paths": {
+    "tracksDir": "./trilhas",
+    "templatesDir": "./templates",
+    "docsDir": "./docs",
+    "outputDir": "./output",
+    "tempDir": "./output/tmp",
+    "assetsDir": "./assets"
+  },
+  "security": {
+    "enforceDemoTenantOnly": true,
+    "redactIdentifiersInLogs": true,
+    "blockExternalUploads": true
+  },
+  "tracks": [
+    { "code": "MS-102", "tier": "expert", "priority": 1 },
+    { "code": "MD-102", "tier": "associate", "priority": 2 },
+    { "code": "AB-900", "tier": "fundamentals", "priority": 3 },
+    { "code": "AB-730", "tier": "fundamentals", "priority": 4 },
+    { "code": "SC-900", "tier": "fundamentals", "priority": 5 },
+    { "code": "MS-900", "tier": "fundamentals", "priority": 6 },
+    { "code": "AZ-900", "tier": "fundamentals", "priority": 7 }
+  ]
+}

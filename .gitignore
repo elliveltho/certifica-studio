@@ -1,0 +1,44 @@
+# Saídas de renderização e artefatos binários locais
+output/
+tmp/
+dist/
+build/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+
+# Dependências e caches
+node_modules/
+.cache/
+.remotion/
+__pycache__/
+*.pyc
+
+# Configurações locais e segredos
+config/studio.config.json
+*.local.json
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+*.key
+*.crt
+*.cer
+*.secret
+
+# Logs e arquivos temporários
+*.log
+*.bak
+*.swp
+*.swo
+
+# Arquivos de sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
