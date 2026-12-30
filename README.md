@@ -105,3 +105,17 @@ Todo o conteúdo produzido no **Certifica Studio** segue cinco regras inegociáv
 ## Licença
 
 Distribuído sob a licença MIT. Consulte [LICENSE](LICENSE) para detalhes.
+
+---
+
+## Portfólio e Ecossistema
+
+Parte do portfólio técnico de [**Elliveltho Barbosa**](https://github.com/elliveltho) — explore os demais projetos relacionados:
+
+| Projeto | Foco |
+| :--- | :--- |
+| [**m365-toolkit**](https://github.com/elliveltho/m365-toolkit) | Toolkit PowerShell 7 *read-only* para auditoria e governança Microsoft 365 (`MS-102`) |
+| [**m365-places-qr-checkin**](https://github.com/elliveltho/m365-places-qr-checkin) | Solução de check-in com QR Code integrada ao ecossistema Microsoft 365 |
+| [**infraestrutura-ia**](https://github.com/elliveltho/infraestrutura-ia) | Arquitetura de referência *Zero Trust* para operação de IA local multi-agente |
+
+<sub>Mantido por [Elliveltho Barbosa](https://github.com/elliveltho) · Perfil principal: [github.com/elliveltho](https://github.com/elliveltho)</sub>
